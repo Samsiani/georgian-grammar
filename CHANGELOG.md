@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 — 2026-12-22
+
+- Punctuation file: all examples are now in italics. No rule changed.
+
 ## 0.1.4 — 2026-12-22
 
 - Punctuation file: the remaining punctuation symbols are named in words. No rule changed.
