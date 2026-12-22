@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 — 2026-12-22
+
+- Punctuation file: the remaining punctuation symbols are named in words. No rule changed.
+
 ## 0.1.3 — 2026-12-22
 
 - Text cleanup for the Claude directory's automatic check. No rule changed.

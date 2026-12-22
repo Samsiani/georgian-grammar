@@ -8,8 +8,8 @@ Sources: A §2.1.9 (answer words), §2.1.11.1, §2.2.3, §2.2.8–2.2.11 · Ar (
 
 ## PUNCT-01 · End of sentence [norm]
 
-- A statement ends with a full stop, a question with a question mark, and an exclamation with an exclamation mark. A rhetorical exclamation takes both: ?!
-- An ellipsis `…` marks an unfinished thought, an open list (instead of `და სხვ.`), or a shortened quotation.
+- A statement ends with a full stop, a question with a question mark, and an exclamation with an exclamation mark. A rhetorical exclamation takes both, the question mark first.
+- An ellipsis marks an unfinished thought, an open list (instead of `და სხვ.`), or a shortened quotation.
 - Headings and titles take no period.
 - A reported question with `-ო` normally takes no question mark: `მკითხა, სად მიდიხარო.`
 
@@ -52,16 +52,17 @@ Decide by direction and function, not by habit.
 | Author's words inside the quote | `– ხვალ, – თქვა ბებიამ, – ადრე წავალთ.` |
 | Dialogue | each turn on a new line, starting with a dash |
 
-```
-– წავიდა დედაშენი?
-– ჰო, წავიდა.
-```
+Example, each turn on its own line:
+
+> – წავიდა დედაშენი?
+>
+> – ჰო, წავიდა.
 
 - Speech reported with the particles `-ო` / `-მეთქი` / `-თქო` takes no quotation marks: `თქვა, ხვალ მოვალო.` (SYN-07)
 
 ## PUNCT-05 · Hyphen vs dash [norm]
 
-- **Hyphen `-`**, no spaces, inside words:
+- **Hyphen**, no spaces, inside words:
   - compounds: `დედ-მამა`, `ერთ-ერთი`;
   - endings on digits and Latin script: `მე-5`, `Google-ის`;
   - the particles `-მეთქი`, `-თქო`.
@@ -69,13 +70,13 @@ Decide by direction and function, not by habit.
   - before direct speech;
   - before a summary;
   - around an insertion.
-- Use one dash character consistently in a text: `–` (en dash) or `—` (em dash) [convention].
+- Use one dash character consistently in a text: the en dash or the em dash [convention].
 - Never use a hyphen as a dash: ✗ `ყველა მოვიდა - შეხვედრა დაიწყო`.
 - Don't scatter dashes through every sentence. Dash overuse is a mark of machine-written text [style].
 
 ## PUNCT-06 · Quotation marks [norm]
 
-- Georgian quotation marks: `„…“` (the opening mark is low, the closing mark is high). ✗ `"…"`, ✗ `«…»` [convention for typed text: prefer `„…“`].
+- Georgian quotation marks: the opening mark is low and the closing mark is high, as in „თბილისი“. Don't use straight quotation marks or angle quotation marks [convention for typed text].
 - Use them for:
   - quotations;
   - irony;
@@ -87,11 +88,11 @@ Decide by direction and function, not by habit.
 ## PUNCT-07 · Parentheses [norm]
 
 - Use them for clarifications and in-text references: `(ა. შანიძე, 1973, 78)`.
-- No space after `(` or before `)`.
+- No space after an opening parenthesis or before a closing one.
 
 ## PUNCT-08 · Spacing [norm]
 
 - No space before a comma, full stop, colon, semicolon, question mark, exclamation mark, ellipsis or closing parenthesis. One space after a comma, full stop, colon, semicolon, question mark or exclamation mark.
 - No space inside quotation marks or parentheses.
 - Numbers: `10 000`, `2,5`, `50%` (NUM-08).
-- Common abbreviations: `და ა.შ.`, `და სხვ.`, `ე.ი.`, `მაგ.`, `ძვ. წ.`, `ახ. წ.`. Don't combine `და ა.შ.` with `…`.
+- Common abbreviations: `და ა.შ.`, `და სხვ.`, `ე.ი.`, `მაგ.`, `ძვ. წ.`, `ახ. წ.`. Don't combine `და ა.შ.` with an ellipsis.
