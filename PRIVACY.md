@@ -1,6 +1,6 @@
 # Privacy policy
 
-**Georgian Grammar Skill** (`georgian-grammar`). Last updated: 2026-11-27.
+**Georgian Grammar Skill** (`georgian-grammar`). Last updated: 2026-12-22.
 
 ## What the plugin is
 
@@ -8,7 +8,7 @@ The plugin is a set of Markdown instruction and rule files. Claude reads them wh
 
 ## Data the plugin handles
 
-The plugin collects, stores and sends **no data**. It contains no scripts, servers, MCP connectors, hooks, analytics or network calls. Nothing you write is sent to the plugin's author or to any third party.
+The plugin collects, stores and sends **no data**. It contains only text: it runs no code, has no analytics and makes no network requests. Nothing you write is sent to the plugin's author or to any third party.
 
 ## Your text
 
@@ -16,4 +16,4 @@ Claude processes any text you ask it to write, correct or translate under Anthro
 
 ## Contact
 
-Questions about this policy: open an issue at <https://github.com/Samsiani/georgian-grammar/issues>.
+Questions about this policy: open an issue at [GitHub Issues](https://github.com/Samsiani/georgian-grammar/issues).

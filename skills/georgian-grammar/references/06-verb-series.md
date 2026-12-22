@@ -74,7 +74,7 @@ Pronouns `მე`, `შენ`, `ჩვენ`, `თქვენ` look the same 
 | should have | `უნდა` + pluperfect | `უნდა დამერეკა` |
 | may / might | `შეიძლება` + optative | `შეიძლება მოვიდეს` |
 | want someone to… | `მინდა (, რომ)` + optative | `მინდა, რომ მოხვიდე` |
-| let's / let him | optative | `წავიდეთ!`, `დავიწყოთ`, `მოვიდეს` |
+| let's / let him | optative | *წავიდეთ!*, `დავიწყოთ`, `მოვიდეს` |
 | purpose ("so that"), main verb present or future | `რომ` / `რათა` + optative | `გირეკავ, რომ გკითხო` |
 | purpose, main verb past | `რომ` / `რათა` + pluperfect | `მივედი, რომ მენახა`, `დავრეკე, რათა გამეგო` |
 | "have you ever…", experience, result | perfect | `გინახავს ეს ფილმი?`, `საქართველოში ყოფილხარ?` |
@@ -92,14 +92,14 @@ Pronouns `მე`, `შენ`, `ჩვენ`, `თქვენ` look the same 
 
 | Need | Form | Examples |
 |---|---|---|
-| Do it! (2nd person) | aorist form | `დაწერე!`, `წაიკითხე!`, `მოიტანეთ!` |
-| Come! / Go! | special forms | `მოდი!`, `წადი!`, `შემოდი!`, `გამოდი!` (aorist `მოხვედი`, `წახვედი` are not imperatives) |
-| Let's do it / let him do it | optative | `დავწეროთ!`, `წავიდეთ!`, `დაწეროს!`, `წაიღონ!` |
-| Don't! (general prohibition) | `ნუ` + present or future | `ნუ წერ!`, `ნუ წახვალ!`, `ნუ ცელქობთ!` |
-| Don't! (specific, firm) | `არ` + optative | `არ დაწერო!`, `არ დაივიწყო!`, `არ წახვიდე!` |
+| Do it! (2nd person) | aorist form | *დაწერე!*, *წაიკითხე!*, *მოიტანეთ!* |
+| Come! / Go! | special forms | *მოდი!*, *წადი!*, *შემოდი!*, *გამოდი!* (aorist `მოხვედი`, `წახვედი` are not imperatives) |
+| Let's do it / let him do it | optative | *დავწეროთ!*, *წავიდეთ!*, *დაწეროს!*, *წაიღონ!* |
+| Don't! (general prohibition) | `ნუ` + present or future | *ნუ წერ!*, *ნუ წახვალ!*, *ნუ ცელქობთ!* |
+| Don't! (specific, firm) | `არ` + optative | *არ დაწერო!*, *არ დაივიწყო!*, *არ წახვიდე!* |
 
-- ✗ `ნუ დაწერე!`, ✗ `ნუ წადი!`: `ნუ` never goes with the aorist or imperative.
-- ✗ `არ დაწერე!` as a prohibition. That sentence means "you didn't write".
+- ✗ *ნუ დაწერე!*, ✗ *ნუ წადი!*: `ნუ` never goes with the aorist or imperative.
+- ✗ *არ დაწერე!* as a prohibition. That sentence means "you didn't write".
 
 ## VSER-05 · Aspect and the choice of preverb [norm]
 

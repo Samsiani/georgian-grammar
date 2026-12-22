@@ -76,7 +76,7 @@ These cover most of the errors in machine-written Georgian. Fix any violation be
 1. Name the layer: spelling, word form, syntax, punctuation, word choice or register.
 2. Answer from the rule. Give the rule ID and one short example.
 3. For multiple choice, check **every** option. Name the error in each rejected option before choosing.
-4. If the answer depends on a dictionary fact the references don't settle (a specific word's spelling, plural or verb form), say so, and suggest checking the orthographic dictionary (ena.ge). Don't guess.
+4. If the answer depends on a dictionary fact the references don't settle (a specific word's spelling, plural or verb form), say so, and suggest checking the orthographic dictionary. Don't guess.
 
 ### Translate
 

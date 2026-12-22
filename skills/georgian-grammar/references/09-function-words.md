@@ -145,7 +145,7 @@ Sources: A §2.1.9–2.1.12, §2.2.9 · B §2.1.8–2.1.11 · C "თანდე
 |---|---|---|
 | `არ` | plain negation: didn't / doesn't / won't | `არ მოვედი` (I didn't come) |
 | `ვერ` | inability: couldn't / can't | `ვერ მოვედი` (I couldn't come) |
-| `ნუ` | prohibition, with the present or future | `ნუ წახვალ!` (VSER-04) |
+| `ნუ` | prohibition, with the present or future | *ნუ წახვალ!* (VSER-04) |
 | `აღარ` / `ვეღარ` / `ნუღარ` | no longer | `აღარ მოვა`, `ვეღარ ვიცანი` |
 | `არც` / `ვერც` / `ნურც` | not even, neither | `არც მე ვიცი` |
 

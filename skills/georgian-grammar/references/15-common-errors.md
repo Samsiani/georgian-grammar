@@ -18,12 +18,12 @@ A fast checklist for correction mode. Each line gives the symptom, an example, a
 | 12 | Missing syncope or truncation | `სტუმარის` · `დედაის` · `ფანჯარის` | `სტუმრის` · `დედის` · `ფანჯრის` | CASE-04, CASE-05 |
 | 13 | Truncated personal name | `ნანის წიგნი` · `გიორგმა` | `ნანას წიგნი` · `გიორგიმ` | CASE-08 |
 | 14 | First name not bare before a surname | `ნოდარი დუმბაძე` · `ილიამ ჭავჭავაძემ` | `ნოდარ დუმბაძე` · `ილია ჭავჭავაძემ` | NAME-01 |
-| 15 | Wrong vocative | `ბატონი გიორგი,` (address) · `გურამი!` | `ბატონო გიორგი,` · `გურამ!` | CASE-08, REG-02 |
+| 15 | Wrong vocative | `ბატონი გიორგი,` (address) · *გურამი!* | `ბატონო გიორგი,` · *გურამ!* | CASE-08, REG-02 |
 | 16 | Polite `თქვენ` with a singular verb | `თქვენ იცი` | `თქვენ იცით` | VPER-07 |
 | 17 | `მისი` / `თავისი` swapped | `დედამ მისი შვილი წაიყვანა` (meaning her own) | `დედამ თავისი შვილი წაიყვანა` | PRON-04 |
 | 18 | Wrong "have" verb for people or things | `ძმა მაქვს` · `ბავშვი მოიტანა` | `ძმა მყავს` · `ბავშვი მოიყვანა` | VPER-08 |
 | 19 | `არ` used for inability | `არ მოვედი` (meaning couldn't) | `ვერ მოვედი` | NEG-01 |
-| 20 | Prohibition with `ნუ` + aorist | `ნუ წადი!` · `ნუ დაწერე!` | `ნუ წახვალ!` · `არ დაწერო!` | VSER-04 |
+| 20 | Prohibition with `ნუ` + aorist | *ნუ წადი!* · *ნუ დაწერე!* | *ნუ წახვალ!* · *არ დაწერო!* | VSER-04 |
 | 21 | Cause and purpose conjunctions swapped | `რათა ავად ვიყავი` | `რადგან ავად ვიყავი` | CONJ-02 |
 | 22 | `რომელიც` copies the antecedent's case | `კაცი, რომელიც წერილი დაწერა` | `კაცი, რომელმაც წერილი დაწერა` | PRON-06 |
 | 23 | `იგივე` not declined | `იგივე წიგნმა` | `იმავე წიგნმა` | PRON-10 |

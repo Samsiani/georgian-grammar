@@ -2,7 +2,7 @@
 
 25 cases for checking the skill by hand, or after any rule change. The expected answers need review by a native speaker before they are treated as gold.
 
-**How to run:** give the model the input with the skill installed. Compare its output with the expected column, then run it again without the skill and compare.
+**How to run:** give the model the input with the skill turned on. Compare its output with the expected column, then run it again without the skill and compare.
 
 ## Correction cases: the text has errors
 

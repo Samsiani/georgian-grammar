@@ -75,7 +75,7 @@ Fast test: if the expression names one concept, it may be joined. If it is still
 - Avoid spellings borrowed through Russian: `ქრონიკა` (✗ `ხრონიკა`), `ფსიქიკა` (✗ `ფსიხიკა`), `იზოლაცია` (✗ `იზოლიაცია`).
 - *-tion* → `-ცია`: `ინფორმაცია`, `ორგანიზაცია`.
 - Do not copy double consonants from the source language: `კლასი`, `პროგრამა`, `კომისია`.
-- For an unusual loanword, check the Georgian orthographic dictionary (ena.ge) or keep to a form you are sure of.
+- For an unusual loanword, check the Georgian orthographic dictionary or keep to a form you are sure of.
 
 ## SPELL-09 · Fixed forms that are often misspelled [norm]
 
@@ -99,7 +99,7 @@ Fast test: if the expression names one concept, it may be joined. If it is still
 
 ## SPELL-10 · Spacing and quotes [norm]
 
-- No space before `, . : ; ? !`; one space after them.
+- No space before a comma, full stop, colon, semicolon, question mark or exclamation mark; one space after them.
 - Quotation marks are `„…“`, not `"…"` or `«…»`.
 
 Full rules: `11-punctuation.md`.

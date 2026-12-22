@@ -1,6 +1,6 @@
 # ქართული გრამატიკის skill-ი
 
-ეს skill-ი Claude-სა და სხვა AI აგენტებს ეხმარება, რომ ქართულად სწორად და ბუნებრივად წერონ.
+ეს skill-ი Claude-სა და სხვა AI ასისტენტებს ეხმარება, რომ ქართულად სწორად და ბუნებრივად წერონ.
 
 skill-ი 15 ფაილში დალაგებულ 128 წესს შეიცავს. თითოეულ წესს აქვს:
 - ნომერი;
@@ -17,25 +17,9 @@ English: [README.md](README.md)
 - **ახსნა.** გრამატიკულ კითხვებს წესებზე დაყრდნობით ხსნის. ტესტურ კითხვაში ყველა პასუხს ამოწმებს.
 - **თარგმნა.** თარგმნისას აზრს ზუსტად გადმოსცემს: ვინ რა გააკეთა, საით, რა პირობით, რამდენად დარწმუნებით და ვისი ნათქვამია.
 
-## დაყენება
+## სად ვნახოთ
 
-### Claude Code
-
-Claude Code-ში გაუშვით:
-
-```
-/plugin marketplace add Samsiani/georgian-grammar
-/plugin install georgian-grammar@georgian-grammar
-```
-
-### Claude-ის აპლიკაცია (claude.ai, Claude Desktop)
-
-1. [Releases](https://github.com/Samsiani/georgian-grammar/releases/latest) გვერდიდან ჩამოტვირთეთ `georgian-grammar.zip`.
-2. Claude-ში გახსენით **Settings → Capabilities** და **Skills** განყოფილებაში ატვირთეთ ფაილი. კოდის შესრულება (code execution) ჩართული უნდა იყოს.
-
-### სხვა აგენტები (Codex და სხვ.)
-
-აგენტის skills საქაღალდეში (Codex-ისთვის ეს არის `~/.codex/skills/`) დააკოპირეთ მხოლოდ `skills/georgian-grammar` საქაღალდე.
+skill-ი და Claude-ში მისი დამატების ინსტრუქცია [ბოლო ვერსიის გვერდზეა](https://github.com/Samsiani/georgian-grammar/releases/latest).
 
 ## წყაროები
 
@@ -49,5 +33,4 @@ Claude Code-ში გაუშვით:
 
 ## ლიცენზია
 
-- წესების ტექსტი: CC BY 4.0.
-- GitHub-ის workflow ფაილები: MIT.
+[CC BY 4.0](LICENSE).

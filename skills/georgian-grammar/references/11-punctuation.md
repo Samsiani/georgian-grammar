@@ -8,7 +8,7 @@ Sources: A §2.1.9 (answer words), §2.1.11.1, §2.2.3, §2.2.8–2.2.11 · Ar (
 
 ## PUNCT-01 · End of sentence [norm]
 
-- Statement `.` · question `?` · exclamation `!` · rhetorical exclamation `?!`.
+- A statement ends with a full stop, a question with a question mark, and an exclamation with an exclamation mark. A rhetorical exclamation takes both: ?!
 - An ellipsis `…` marks an unfinished thought, an open list (instead of `და სხვ.`), or a shortened quotation.
 - Headings and titles take no period.
 - A reported question with `-ო` normally takes no question mark: `მკითხა, სად მიდიხარო.`
@@ -26,10 +26,10 @@ Sources: A §2.1.9 (answer words), §2.1.11.1, §2.2.3, §2.2.8–2.2.11 · Ar (
 | Around direct address (vocative) | `ნინო, მოდი.` · `მოდი, ნინო.` · `დღეს, მეგობრებო, დავიწყოთ.` |
 | Around parenthetical words and phrases | `რა თქმა უნდა`, `სამწუხაროდ`, `საბედნიეროდ`, `ჩემი აზრით`, `მაგალითად`, `როგორც ჩანს`, `სხვათა შორის`, `ერთი სიტყვით` |
 | Around detached modifiers and appositions after the noun | `შორს ჩანდა მყინვარი, თეთრი და ამაყი.` · `ჩემი მეგობარი, ჩამოსული სოფლიდან, …` |
-| After interjections and answer words followed by more words | `ოჰ, რა ლამაზია!` · `დიახ, ბატონო.` · `არა, ვერ მოვალ.` |
+| After interjections and answer words followed by more words | *ოჰ, რა ლამაზია!* · `დიახ, ბატონო.` · `არა, ვერ მოვალ.` |
 
 - No comma between the subject and the verb, or between a verb and its object.
-- A standalone vocative takes `!`: `გიორგი!`. At the start of a sentence, use `!` for strong feeling with a pause, otherwise a comma.
+- A standalone vocative takes an exclamation mark: *გიორგი!* At the start of a sentence, use an exclamation mark for strong feeling with a pause, otherwise a comma.
 
 ## PUNCT-03 · Colon, dash and semicolon around lists and explanations [norm]
 
@@ -75,7 +75,7 @@ Decide by direction and function, not by habit.
 
 ## PUNCT-06 · Quotation marks [norm]
 
-- Georgian quotation marks: `„…“` (opening low `„` U+201E, closing high `“` U+201C). ✗ `"…"`, ✗ `«…»` [convention for typed text: prefer `„…“`].
+- Georgian quotation marks: `„…“` (the opening mark is low, the closing mark is high). ✗ `"…"`, ✗ `«…»` [convention for typed text: prefer `„…“`].
 - Use them for:
   - quotations;
   - irony;
@@ -91,7 +91,7 @@ Decide by direction and function, not by habit.
 
 ## PUNCT-08 · Spacing [norm]
 
-- No space before `, . : ; ? ! … )`. One space after `, . : ; ? !`.
+- No space before a comma, full stop, colon, semicolon, question mark, exclamation mark, ellipsis or closing parenthesis. One space after a comma, full stop, colon, semicolon, question mark or exclamation mark.
 - No space inside quotation marks or parentheses.
 - Numbers: `10 000`, `2,5`, `50%` (NUM-08).
 - Common abbreviations: `და ა.შ.`, `და სხვ.`, `ე.ი.`, `მაგ.`, `ძვ. წ.`, `ახ. წ.`. Don't combine `და ა.შ.` with `…`.

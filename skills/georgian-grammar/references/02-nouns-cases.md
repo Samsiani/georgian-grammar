@@ -110,10 +110,10 @@ Then check the genitive to see whether the noun syncopates (`ირემ-ი �
 - **Several people with one surname** take a plural surname: `გარსევან და ილია ჭავჭავაძეები`, `ორბელიანები`.
 - **First name + surname:** only the surname declines: `ილია ჭავჭავაძემ`, `ილია ჭავჭავაძის`, `ილია ჭავჭავაძეს` (✗ `ილიამ ჭავჭავაძემ`).
 - **Vocative:**
-  - First names take no ending, and a consonant stem drops the nominative `-ი`: `გურამ!`, `მერაბ!`, `დარეჯან!`, `გიორგი!`, `ნინო!`. ✗ `გურამი!`, ✗ `დარეჯანო!`, ✗ `გოჩავ!`, ✗ `პეტრევ!`.
-  - Consonant-stem surnames take `-ო`: `შატბერაშვილო!`.
-  - Vowel-stem surnames take nothing: `ლეონიძე!`.
-  - Place names behave like common nouns: `თბილისო!`.
+  - First names take no ending, and a consonant stem drops the nominative `-ი`: *გურამ!*, *მერაბ!*, *დარეჯან!*, *გიორგი!*, *ნინო!*. ✗ *გურამი!*, ✗ *დარეჯანო!*, ✗ *გოჩავ!*, ✗ *პეტრევ!*.
+  - Consonant-stem surnames take `-ო`: *შატბერაშვილო!*.
+  - Vowel-stem surnames take nothing: *ლეონიძე!*.
+  - Place names behave like common nouns: *თბილისო!*.
 - **Place names** follow common-noun rules, so `-ა` stems truncate: `მცხეთის`, `ამერიკის`, `ესპანეთის`.
 
 ## CASE-09 · A title or role noun before a name [norm]

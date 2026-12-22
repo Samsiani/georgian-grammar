@@ -95,7 +95,7 @@ There are 15 modern preverbs. Plain preverbs point **away** from the speaker. Pr
 | `შე-` | in | `შემო-` (`შემოვიდა`: came in) |
 | `გა-` | out, through | `გამო-` (`გამოვიდა`: came out) |
 | `გადა-` | across, over | `გადმო-` (`გადმოვიდა`: came across) |
-| `წა-` | off, away | `წამო-` (`წამოვიდა`: set off this way; `წამოდი!`: come along) |
+| `წა-` | off, away | `წამო-` (`წამოვიდა`: set off this way; *წამოდი!*: come along) |
 | `მი-` | to a goal there | `მო-` (`მოვიდა`: came) |
 | `და-` | down onto a surface, around; often only perfective | — |
 

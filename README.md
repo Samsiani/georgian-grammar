@@ -1,6 +1,6 @@
 # Georgian Grammar Skill
 
-An agent skill that helps Claude and other AI agents write, correct, translate and explain **Georgian (ქართული)** accurately.
+A skill that helps Claude and other AI assistants write, correct, translate and explain **Georgian (ქართული)** accurately.
 
 It holds **128 numbered rules** in 15 reference files. They cover case marking by tense series, verb agreement and inversion, declension with stem changes, numerals and dates, postpositions, negation, reported speech, punctuation, polite register, calques, and translation fidelity. Each rule has an ID, a tag (`[norm]`, `[convention]` or `[style]`), correct and incorrect examples, and its source.
 
@@ -15,41 +15,17 @@ It holds **128 numbered rules** in 15 reference files. They cover case marking b
 | **Explain** | Answers grammar questions from the rules. For multiple-choice questions it checks every option. |
 | **Translate** | Keeps who did what, direction, causation, certainty, conditions, evidentiality, and whose words are reported. |
 
-## Install
+## How to get it
 
-### Claude Code (plugin)
-
-In Claude Code, run:
-
-```
-/plugin marketplace add Samsiani/georgian-grammar
-/plugin install georgian-grammar@georgian-grammar
-```
-
-### Claude Code (manual)
-
-Download this repository from GitHub (**Code → Download ZIP**). Copy the `skills/georgian-grammar` folder into `~/.claude/skills/`. For a single project, copy it into that project's `.claude/skills/` folder instead.
-
-### Claude apps (claude.ai, Claude Desktop)
-
-1. Download `georgian-grammar.zip` from the [latest release](https://github.com/Samsiani/georgian-grammar/releases/latest).
-2. In Claude, open **Settings → Capabilities**. In **Skills**, upload the zip. Code execution must be enabled for skills.
-
-### Other agents (Codex and any agent that supports Agent Skills)
-
-Copy only the `skills/georgian-grammar` folder into the agent's skills directory, for example `~/.codex/skills/` for Codex.
-
-> Other Georgian skills also use the name `georgian-grammar`. If you install one manually next to this one, rename one of the folders. Plugin installs are namespaced and don't clash.
+The [latest release](https://github.com/Samsiani/georgian-grammar/releases/latest) has the packaged skill and the steps for adding it to Claude Code and the Claude apps.
 
 ## Structure
 
 ```
-.claude-plugin/          plugin.json, marketplace.json (Claude Code)
 skills/georgian-grammar/
   SKILL.md               modes, 12 core checks, reference map
   references/            15 rule files (01-spelling … 15-common-errors)
 evals/cases.md           25 test cases: corrections, clean texts, writing tasks
-.github/workflows/       builds the release zip on every v* tag
 ```
 
 ## Testing
@@ -82,5 +58,4 @@ Keep rule IDs unique, tag every rule, and restate sources in your own words.
 
 ## License
 
-- Rule content (`skills/`, `evals/`, documentation): [CC BY 4.0](LICENSE).
-- GitHub workflow files: [MIT](LICENSE-CODE.txt).
+[CC BY 4.0](LICENSE).
